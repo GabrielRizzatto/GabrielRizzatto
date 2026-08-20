@@ -46,12 +46,12 @@ Atualmente desenvolvo sistemas robustos e APIs, com forte ênfase em código lim
     <div align="center">
       <img
         height="180"
-        src="https://github-readme-stats-sigma-five.vercel.app/api?username=GabrielRizzatto&show_icons=true&theme=react&include_all_commits=true&locale=pt-br"
+        src="https://github-stats-extended.vercel.app/api?username=GabrielRizzatto&show_icons=true&theme=react&include_all_commits=true&locale=pt-br"
       />
       &nbsp;&nbsp;&nbsp;&nbsp;
       <img
         height="180"
-        src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=GabrielRizzatto&layout=compact&custom_title=Tecnologias&langs_count=9&theme=react"
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=GabrielRizzatto&layout=compact&custom_title=Tecnologias&langs_count=9&theme=react"
       />
     </div>
 </p>
